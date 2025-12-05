@@ -1,0 +1,90 @@
+{
+    "pageContent": {
+        "hero": {
+            "title": "Place Your",
+            "titleAccent": "Order",
+            "description": "Fill out the form below and we'll get back to you shortly to confirm your custom order."
+        },
+        "form": {
+            "title": "Order Details",
+            "subtitle": "Please provide your information and order details",
+            "fields": {
+                "name": {
+                    "label": "Full Name",
+                    "placeholder": "Enter your full name",
+                    "required": true
+                },
+                "phone": {
+                    "label": "Phone Number",
+                    "placeholder": "+1 234 567 890",
+                    "required": true
+                },
+                "email": {
+                    "label": "Email Address",
+                    "placeholder": "your.email@example.com",
+                    "required": false
+                },
+                "address": {
+                    "label": "Delivery Address",
+                    "placeholder": "Enter your complete address",
+                    "required": true
+                },
+                "orderType": {
+                    "label": "Order Type",
+                    "options": [
+                        "Select from Menu",
+                        "Custom Order"
+                    ],
+                    "required": true
+                },
+                "orderDetails": {
+                    "label": "Order Details",
+                    "placeholder": "Describe what you'd like to order (flavor, size, design, special requests, etc.)",
+                    "required": true
+                },
+                "deliveryDate": {
+                    "label": "Preferred Delivery Date",
+                    "required": true
+                },
+                "message": {
+                    "label": "Additional Notes",
+                    "placeholder": "Any special instructions or requests?",
+                    "required": false
+                }
+            },
+            "submitButton": "Submit Order Request",
+            "successMessage": "Thank you for your order! We'll contact you shortly to confirm details and provide the final price.",
+            "errorMessage": "Please fill in all required fields."
+        },
+        "info": {
+            "title": "How It Works",
+            "steps": [
+                {
+                    "number": "1",
+                    "title": "Fill the Form",
+                    "description": "Provide your details and order information"
+                },
+                {
+                    "number": "2",
+                    "title": "We'll Contact You",
+                    "description": "We'll reach out within 24 hours to confirm"
+                },
+                {
+                    "number": "3",
+                    "title": "Price Confirmation",
+                    "description": "We'll provide a quote and finalize details"
+                },
+                {
+                    "number": "4",
+                    "title": "Enjoy Your Order",
+                    "description": "We'll deliver your fresh baked goods on time"
+                }
+            ]
+        },
+        "alternativeContact": {
+            "title": "Prefer to Chat Directly?",
+            "description": "You can also reach us via WhatsApp for instant communication!",
+            "buttonText": "Chat on WhatsApp"
+        }
+    }
+}

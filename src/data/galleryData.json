@@ -1,0 +1,110 @@
+{
+    "categories": [
+        {
+            "id": "all",
+            "name": "All Photos"
+        },
+        {
+            "id": "wedding",
+            "name": "Wedding Cakes"
+        },
+        {
+            "id": "birthday",
+            "name": "Birthday"
+        },
+        {
+            "id": "custom",
+            "name": "Custom Designs"
+        },
+        {
+            "id": "cupcakes",
+            "name": "Cupcakes & More"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "category": "wedding",
+            "title": "Elegant Floral Tier",
+            "image": "https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600&q=80"
+        },
+        {
+            "id": 2,
+            "category": "wedding",
+            "title": "Rustic Naked Cake",
+            "image": "https://images.unsplash.com/photo-1546852199-2d8e8c4daacd?w=600&q=80"
+        },
+        {
+            "id": 3,
+            "category": "wedding",
+            "title": "Classic White Wedding",
+            "image": "https://images.unsplash.com/photo-1525253013412-55c1a69a5738?w=600&q=80"
+        },
+        {
+            "id": 4,
+            "category": "birthday",
+            "title": "Rainbow Drip Cake",
+            "image": "https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=600&q=80"
+        },
+        {
+            "id": 5,
+            "category": "birthday",
+            "title": "Chocolate Overload",
+            "image": "https://images.unsplash.com/photo-1562772379-08f67f61900a?w=600&q=80"
+        },
+        {
+            "id": 6,
+            "category": "birthday",
+            "title": "Unicorn Fantasy",
+            "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600&q=80"
+        },
+        {
+            "id": 7,
+            "category": "custom",
+            "title": "Anniversary Special",
+            "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+        },
+        {
+            "id": 8,
+            "category": "custom",
+            "title": "Graduation Theme",
+            "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80"
+        },
+        {
+            "id": 9,
+            "category": "custom",
+            "title": "Baby Shower",
+            "image": "https://images.unsplash.com/photo-1586788680434-30d32443d468?w=600&q=80"
+        },
+        {
+            "id": 10,
+            "category": "cupcakes",
+            "title": "Floral Cupcakes",
+            "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600&q=80"
+        },
+        {
+            "id": 11,
+            "category": "cupcakes",
+            "title": "Gourmet Assortment",
+            "image": "https://images.unsplash.com/photo-1519869325930-281384150729?w=600&q=80"
+        },
+        {
+            "id": 12,
+            "category": "cupcakes",
+            "title": "Red Velvet Bites",
+            "image": "https://images.unsplash.com/photo-1599785209707-3085c7462568?w=600&q=80"
+        }
+    ],
+    "pageContent": {
+        "hero": {
+            "title": "Our Masterpieces",
+            "description": "Browse through our collection of custom cakes and treats. Each creation is a work of art, made to make your celebration special."
+        },
+        "cta": {
+            "title": "Follow Us on Instagram",
+            "description": "See our latest creations and behind-the-scenes moments @joes_bakelicious",
+            "buttonText": "Follow Us",
+            "buttonLink": "#"
+        }
+    }
+}

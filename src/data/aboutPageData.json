@@ -1,0 +1,99 @@
+{
+    "hero": {
+        "badge": "Our Story",
+        "title": "Baking Dreams into",
+        "titleAccent": "Reality",
+        "description": "What started as a passion project in a small home kitchen has grown into a beloved bakery serving our community with handcrafted treats made with love.",
+        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80",
+        "imageAlt": "Baking Process"
+    },
+    "mission": {
+        "title": "Our",
+        "titleAccent": "Mission",
+        "paragraphs": [
+            "At joes_bakelicious, we believe that every celebration deserves a perfect centerpiece. Our mission is to create memorable moments through exceptional baked goods that not only taste amazing but also bring joy and smiles to every occasion.",
+            "We're committed to using only the finest ingredients, traditional baking methods, and a whole lot of heart in everything we create."
+        ],
+        "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600&q=80",
+        "imageAlt": "Fresh Baked Goods"
+    },
+    "values": {
+        "title": "What Makes Us",
+        "titleAccent": "Special",
+        "subtitle": "Our commitment to quality and care in every creation",
+        "items": [
+            {
+                "icon": "Heart",
+                "title": "Made with Love",
+                "description": "Every item is handcrafted with passion and attention to detail in our home kitchen."
+            },
+            {
+                "icon": "Award",
+                "title": "Premium Ingredients",
+                "description": "We use only the finest, freshest ingredients with no artificial preservatives."
+            },
+            {
+                "icon": "Users",
+                "title": "Custom Creations",
+                "description": "Your vision, our expertise. We bring your dream cakes and treats to life."
+            }
+        ]
+    },
+    "meetJoe": {
+        "title": "Meet",
+        "titleAccent": "Joe",
+        "image": "https://images.unsplash.com/photo-1543252965-1f8ff5e59163?w=500&q=80",
+        "imageAlt": "Joe Baking",
+        "paragraphs": [
+            "Hi! I'm Joe, the baker behind joes_bakelicious. My journey into baking started in my grandmother's kitchen, where I learned that the secret ingredient to any great recipe is love.",
+            "After years of perfecting recipes and bringing joy to family and friends, I decided to share my passion with the community. What started as birthday cakes for neighbors has grown into a thriving home bakery.",
+            "Every cake, cookie, and pastry that leaves my kitchen carries a piece of that original love and dedication. I can't wait to create something special for you!"
+        ]
+    },
+    "process": {
+        "title": "How We",
+        "titleAccent": "Work",
+        "subtitle": "From order to delivery, we ensure perfection every step of the way",
+        "steps": [
+            {
+                "number": "01",
+                "icon": "MessageCircle",
+                "title": "Order & Consult",
+                "description": "Share your vision with us via WhatsApp or our order form"
+            },
+            {
+                "number": "02",
+                "icon": "Cake",
+                "title": "Custom Design",
+                "description": "We create a custom design and confirm all details with you"
+            },
+            {
+                "number": "03",
+                "icon": "Clock",
+                "title": "Fresh Baking",
+                "description": "Your order is baked fresh, never in advance"
+            },
+            {
+                "number": "04",
+                "icon": "Heart",
+                "title": "Delivery",
+                "description": "We deliver your perfect treat ready to enjoy"
+            }
+        ]
+    },
+    "cta": {
+        "title": "Ready to Create Something Amazing?",
+        "description": "Let's work together to make your next celebration unforgettable.",
+        "buttons": [
+            {
+                "text": "Chat on WhatsApp",
+                "type": "whatsapp"
+            },
+            {
+                "text": "View Our Menu",
+                "link": "/menu",
+                "type": "white"
+            }
+        ]
+    }
+}

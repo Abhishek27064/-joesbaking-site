@@ -992,3 +992,105 @@ img {
 .gallery-item:hover .gallery-overlay-content {
   transform: translateY(0);
 }
+
+/* Contact/Order Form Styles */
+.contact-form-container {
+  background-color: white;
+  padding: var(--space-3xl);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+  margin-top: var(--space-2xl);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  padding: var(--space-md);
+  border: 2px solid var(--color-bg-secondary);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  transition: all 0.3s;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+.price-estimate {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: 1.125rem;
+  color: var(--color-text);
+}
+
+.price-estimate strong {
+  color: var(--color-accent);
+  font-size: 1.5rem;
+}
+
+.contact-success {
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+}
+
+.contact-success-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-2xl);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-form-container {
+    padding: var(--space-2xl) var(--space-lg);
+  }
+
+  .about-process {
+    grid-template-columns: 1fr;
+  }
+}

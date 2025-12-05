@@ -1,0 +1,59 @@
+{
+    "siteName": "joes_bakelicious",
+    "tagline": "Fresh cakes & bakes made at home with love and care",
+    "contact": {
+        "phone": "+1 234 567 890",
+        "email": "hello@joesbakelicious.com",
+        "whatsapp": "1234567890",
+        "whatsappUrl": "https://wa.me/1234567890"
+    },
+    "social": {
+        "instagram": {
+            "handle": "@joes_bakelicious",
+            "url": "#"
+        }
+    },
+    "navigation": [
+        {
+            "label": "Home",
+            "path": "/"
+        },
+        {
+            "label": "Menu",
+            "path": "/menu"
+        },
+        {
+            "label": "About",
+            "path": "/about"
+        },
+        {
+            "label": "Gallery",
+            "path": "/gallery"
+        }
+    ],
+    "footer": {
+        "brand": {
+            "name": "joes_bakelicious",
+            "description": "Fresh cakes & bakes made at home with love and care."
+        },
+        "quickLinks": [
+            {
+                "label": "Home",
+                "path": "/"
+            },
+            {
+                "label": "Menu",
+                "path": "/menu"
+            },
+            {
+                "label": "About",
+                "path": "/about"
+            },
+            {
+                "label": "Gallery",
+                "path": "/gallery"
+            }
+        ],
+        "copyright": "joes_bakelicious. All rights reserved."
+    }
+}

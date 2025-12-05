@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Menu, X, ShoppingBag, Instagram, Phone, Mail } from 'lucide-react';
 import { useState } from 'react';
+import siteConfig from '../../data/siteConfig.json';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -13,15 +14,16 @@ const Navbar = () => {
                     <div className="navbar-logo-icon">
                         <ShoppingBag size={24} />
                     </div>
-                    <span className="navbar-logo-text">joes_bakelicious</span>
+                    <span className="navbar-logo-text">{siteConfig.siteName}</span>
                 </Link>
 
                 {/* Desktop Menu */}
                 <div className={`navbar-menu ${isOpen ? 'active' : ''}`}>
-                    <Link to="/" className="navbar-link">Home</Link>
-                    <Link to="/menu" className="navbar-link">Menu</Link>
-                    <Link to="/about" className="navbar-link">About</Link>
-                    <Link to="/gallery" className="navbar-link">Gallery</Link>
+                    {siteConfig.navigation.map((item, index) => (
+                        <Link key={index} to={item.path} className="navbar-link">
+                            {item.label}
+                        </Link>
+                    ))}
                     <Link to="/contact" className="btn-primary">
                         Order Now
                     </Link>
@@ -40,15 +42,17 @@ const Navbar = () => {
 };
 
 const Footer = () => {
+    const currentYear = new Date().getFullYear();
+
     return (
         <footer className="footer">
             <div className="container">
                 <div className="footer-grid">
                     {/* Brand */}
                     <div>
-                        <h3 className="footer-brand">joes_bakelicious</h3>
+                        <h3 className="footer-brand">{siteConfig.footer.brand.name}</h3>
                         <p className="footer-description">
-                            Fresh cakes & bakes made at home with love and care.
+                            {siteConfig.footer.brand.description}
                         </p>
                     </div>
 
@@ -56,10 +60,11 @@ const Footer = () => {
                     <div>
                         <h4 className="footer-title">Quick Links</h4>
                         <div className="footer-links">
-                            <Link to="/" className="footer-link">Home</Link>
-                            <Link to="/menu" className="footer-link">Menu</Link>
-                            <Link to="/about" className="footer-link">About</Link>
-                            <Link to="/gallery" className="footer-link">Gallery</Link>
+                            {siteConfig.footer.quickLinks.map((link, index) => (
+                                <Link key={index} to={link.path} className="footer-link">
+                                    {link.label}
+                                </Link>
+                            ))}
                         </div>
                     </div>
 
@@ -69,11 +74,11 @@ const Footer = () => {
                         <div className="footer-contact">
                             <div className="footer-contact-item">
                                 <Phone size={16} />
-                                <span>+1 234 567 890</span>
+                                <span>{siteConfig.contact.phone}</span>
                             </div>
                             <div className="footer-contact-item">
                                 <Mail size={16} />
-                                <span>hello@joesbakelicious.com</span>
+                                <span>{siteConfig.contact.email}</span>
                             </div>
                         </div>
                     </div>
@@ -82,7 +87,7 @@ const Footer = () => {
                     <div>
                         <h4 className="footer-title">Follow Us</h4>
                         <div className="footer-social">
-                            <a href="#" className="footer-social-icon">
+                            <a href={siteConfig.social.instagram.url} className="footer-social-icon">
                                 <Instagram size={20} />
                             </a>
                         </div>
@@ -90,7 +95,7 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-bottom">
-                    © {new Date().getFullYear()} joes_bakelicious. All rights reserved.
+                    © {currentYear} {siteConfig.footer.copyright}
                 </div>
             </div>
         </footer>

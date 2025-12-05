@@ -1,0 +1,173 @@
+{
+    "categories": [
+        {
+            "id": "all",
+            "name": "All Items"
+        },
+        {
+            "id": "cakes",
+            "name": "Cakes"
+        },
+        {
+            "id": "cookies",
+            "name": "Cookies"
+        },
+        {
+            "id": "pastries",
+            "name": "Pastries"
+        },
+        {
+            "id": "seasonal",
+            "name": "Seasonal"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "name": "Classic Chocolate Cake",
+            "category": "cakes",
+            "price": "$45",
+            "rating": 5,
+            "description": "Rich & fudgy chocolate layers with ganache",
+            "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80"
+        },
+        {
+            "id": 2,
+            "name": "Berry Vanilla Cake",
+            "category": "cakes",
+            "price": "$40",
+            "rating": 5,
+            "description": "Light vanilla sponge with fresh berries",
+            "image": "https://images.unsplash.com/photo-1464349095431-e9a211853df5?w=400&q=80"
+        },
+        {
+            "id": 3,
+            "name": "Caramel Drip Cake",
+            "category": "cakes",
+            "price": "$50",
+            "rating": 5,
+            "description": "Sweet & salty caramel perfection",
+            "image": "https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&q=80"
+        },
+        {
+            "id": 4,
+            "name": "Red Velvet Cake",
+            "category": "cakes",
+            "price": "$48",
+            "rating": 5,
+            "description": "Classic favorite with cream cheese frosting",
+            "image": "https://images.unsplash.com/photo-1586788680434-30d32443d468?w=400&q=80"
+        },
+        {
+            "id": 5,
+            "name": "Lemon Blueberry Cake",
+            "category": "cakes",
+            "price": "$42",
+            "rating": 5,
+            "description": "Tangy lemon with fresh blueberries",
+            "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80"
+        },
+        {
+            "id": 6,
+            "name": "Funfetti Birthday Cake",
+            "category": "cakes",
+            "price": "$38",
+            "rating": 5,
+            "description": "Colorful celebration in every bite",
+            "image": "https://images.unsplash.com/photo-1626803775151-61d756612f97?w=400&q=80"
+        },
+        {
+            "id": 7,
+            "name": "Chocolate Chip Cookies",
+            "category": "cookies",
+            "price": "$15",
+            "rating": 5,
+            "description": "Classic cookies with premium chocolate",
+            "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80"
+        },
+        {
+            "id": 8,
+            "name": "Sugar Cookie Box",
+            "category": "cookies",
+            "price": "$18",
+            "rating": 5,
+            "description": "Decorated custom sugar cookies (dozen)",
+            "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80"
+        },
+        {
+            "id": 9,
+            "name": "Oatmeal Raisin",
+            "category": "cookies",
+            "price": "$14",
+            "rating": 5,
+            "description": "Wholesome oats with plump raisins",
+            "image": "https://images.unsplash.com/photo-1590080876787-86be4df2e879?w=400&q=80"
+        },
+        {
+            "id": 10,
+            "name": "Croissants (6 pack)",
+            "category": "pastries",
+            "price": "$20",
+            "rating": 5,
+            "description": "Buttery, flaky French pastries",
+            "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80"
+        },
+        {
+            "id": 11,
+            "name": "Fruit Danish",
+            "category": "pastries",
+            "price": "$8",
+            "rating": 5,
+            "description": "Delicate pastry with fresh fruit",
+            "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80"
+        },
+        {
+            "id": 12,
+            "name": "Cinnamon Rolls (4 pack)",
+            "category": "pastries",
+            "price": "$16",
+            "rating": 5,
+            "description": "Gooey rolls with cream cheese icing",
+            "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&q=80"
+        },
+        {
+            "id": 13,
+            "name": "Pumpkin Spice Cake",
+            "category": "seasonal",
+            "price": "$44",
+            "rating": 5,
+            "description": "Fall favorite with cream cheese frosting",
+            "image": "https://images.unsplash.com/photo-1587241321921-91afa325e6a8?w=400&q=80"
+        },
+        {
+            "id": 14,
+            "name": "Gingerbread Cookies",
+            "category": "seasonal",
+            "price": "$16",
+            "rating": 5,
+            "description": "Festive spiced cookies (dozen)",
+            "image": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400&q=80"
+        },
+        {
+            "id": 15,
+            "name": "Holiday Fruit Cake",
+            "category": "seasonal",
+            "price": "$52",
+            "rating": 5,
+            "description": "Traditional cake with premium dried fruits",
+            "image": "https://images.unsplash.com/photo-1588195538326-c5f1f23fa438?w=400&q=80"
+        }
+    ],
+    "pageContent": {
+        "hero": {
+            "title": "Our Delicious Menu",
+            "description": "Every item is handcrafted with love, using the finest ingredients. Pre-order your favorites today!"
+        },
+        "cta": {
+            "title": "Don't See What You're Looking For?",
+            "description": "We love creating custom orders! Contact us to discuss your dream cake or special request.",
+            "buttonText": "Request Custom Order",
+            "buttonLink": "/contact"
+        }
+    }
+}

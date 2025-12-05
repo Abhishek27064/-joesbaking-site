@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import Menu from './pages/Menu';
 import About from './pages/About';
 import Gallery from './pages/Gallery';
+import Contact from './pages/Contact';
 
 const Layout = () => {
   return (
@@ -26,7 +27,7 @@ function App() {
         <Route path="about" element={<About />} />
         <Route path="menu" element={<Menu />} />
         <Route path="gallery" element={<Gallery />} />
-        <Route path="contact" element={<div className="page-placeholder">Contact Page Coming Soon</div>} />
+        <Route path="contact" element={<Contact />} />
       </Route>
     </Routes>
   );

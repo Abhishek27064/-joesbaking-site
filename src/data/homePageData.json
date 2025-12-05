@@ -1,0 +1,130 @@
+{
+    "hero": {
+        "badge": "Fresh cakes & bakes made at home",
+        "title": "Life is short,",
+        "titleAccent": "make it sweet.",
+        "description": "Handcrafted cakes, cookies, and pastries made with love in our home kitchen. Fresh ingredients, unforgettable flavors.",
+        "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80",
+        "imageAlt": "Delicious Cake",
+        "buttons": [
+            {
+                "text": "See Menu",
+                "link": "/menu",
+                "type": "primary"
+            },
+            {
+                "text": "Contact Us",
+                "link": "/contact",
+                "type": "secondary"
+            }
+        ],
+        "floatingBadge": {
+            "title": "Top Rated",
+            "subtitle": "5 Star Bakery"
+        }
+    },
+    "offerings": {
+        "title": "What We",
+        "titleAccent": "Offer",
+        "items": [
+            {
+                "icon": "🎂",
+                "title": "Birthday Cakes"
+            },
+            {
+                "icon": "✨",
+                "title": "Custom Cakes"
+            },
+            {
+                "icon": "🍪",
+                "title": "Cookies & Pastries"
+            },
+            {
+                "icon": "🎄",
+                "title": "Seasonal Specials"
+            }
+        ]
+    },
+    "bestSellers": {
+        "title": "Best",
+        "titleAccent": "Sellers",
+        "subtitle": "Our most loved creations",
+        "items": [
+            {
+                "name": "Classic Chocolate",
+                "price": "$45",
+                "description": "Rich & fudgy",
+                "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80"
+            },
+            {
+                "name": "Berry Vanilla",
+                "price": "$40",
+                "description": "Light & fruity",
+                "image": "https://images.unsplash.com/photo-1464349095431-e9a211853df5?w=400&q=80"
+            },
+            {
+                "name": "Caramel Drip",
+                "price": "$50",
+                "description": "Sweet & salty",
+                "image": "https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&q=80"
+            },
+            {
+                "name": "Red Velvet",
+                "price": "$48",
+                "description": "Classic favorite",
+                "image": "https://images.unsplash.com/photo-1586788680434-30d32443d468?w=400&q=80"
+            }
+        ]
+    },
+    "whyChooseUs": {
+        "title": "Why Choose",
+        "titleAccent": "joes_bakelicious",
+        "features": [
+            {
+                "title": "100% Homemade",
+                "description": "Made in our home kitchen with care."
+            },
+            {
+                "title": "Fresh Ingredients",
+                "description": "No preservatives, just pure goodness."
+            },
+            {
+                "title": "Custom Designs",
+                "description": "We bring your cake vision to life."
+            }
+        ]
+    },
+    "galleryPreview": {
+        "title": "From Our",
+        "titleAccent": "Oven",
+        "subtitle": "A glimpse of our recent creations",
+        "images": [
+            "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80",
+            "https://images.unsplash.com/photo-1626803775151-61d756612f97?w=400&q=80",
+            "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&q=80",
+            "https://images.unsplash.com/photo-1588195538326-c5f1f23fa438?w=400&q=80"
+        ],
+        "ctaText": "View Full Gallery",
+        "ctaLink": "/gallery"
+    },
+    "testimonial": {
+        "quote": "The best chocolate cake I've ever had! It was so moist and the design was exactly what I wanted for my daughter's birthday.",
+        "author": "Sarah J.",
+        "role": "Happy Customer"
+    },
+    "cta": {
+        "title": "Ready to Order?",
+        "description": "Have a custom design in mind or craving something sweet? Reach out to us now!",
+        "buttons": [
+            {
+                "text": "Chat on WhatsApp",
+                "type": "whatsapp"
+            },
+            {
+                "text": "Fill Order Form",
+                "link": "/contact",
+                "type": "white"
+            }
+        ]
+    }
+}
